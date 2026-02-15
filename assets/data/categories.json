@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": "action",
+      "image": "assets/images/categories/image 12.png",
+      "en": { "name": "ACTION" },
+      "ms": { "name": "TINDAKAN" }
+    },
+    {
+      "id": "things",
+      "image": "assets/images/categories/image 13.png",
+      "en": { "name": "THINGS" },
+      "ms": { "name": "BARANG" }
+    },
+    {
+      "id": "people",
+      "image": "assets/images/categories/image 14.png",
+      "en": { "name": "PEOPLE" },
+      "ms": { "name": "ORANG" }
+    },
+    {
+      "id": "question",
+      "image": "assets/images/categories/image 15.png",
+      "en": { "name": "QUESTION" },
+      "ms": { "name": "SOALAN" }
+    },
+    {
+      "id": "food",
+      "image": "assets/images/categories/image 16.png",
+      "en": { "name": "FOOD" },
+      "ms": { "name": "MAKANAN" }
+    },
+    {
+      "id": "places",
+      "image": "assets/images/categories/image 17.png",
+      "en": { "name": "PLACES" },
+      "ms": { "name": "TEMPAT" }
+    }
+  ]
+}

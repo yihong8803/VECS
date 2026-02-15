@@ -1,0 +1,134 @@
+{
+  "choose_language": {
+    "title": "Pilih bahasa pilihan anda",
+    "english": "Inggeris",
+    "malay": "Melayu"
+  },
+  "settings": {
+    "title": "SETING",
+    "text_to_speech": "Teks ke Pertuturan",
+    "text_label": "Label Teks",
+    "languages": "Bahasa",
+    "privacy_policy": "Dasar Privasi",
+    "about_us": "Tentang Kami",
+    "logout": "Log Keluar",
+    "current_language_english": "Inggeris",
+    "current_language_malay": "Melayu"
+  },
+  "privacy": {
+    "title": "Dasar Privasi",
+    "heading": "Dasar Privasi Aplikasi VECS",
+    "intro": "VECS menghargai privasi pengguna dan direka untuk menyediakan pengalaman komunikasi yang selamat dan ringkas tanpa memerlukan pengenalan peribadi atau pendaftaran akaun.",
+    "stored_intro": "VECS mungkin menyimpan maklumat terhad secara tempatan pada peranti untuk menyokong fungsi aplikasi, termasuk:",
+    "bullet_language": "Bahasa yang dipilih",
+    "bullet_audio": "Pilihan audio (teks-ke-pertuturan)",
+    "bullet_favourites": "Simbol komunikasi kegemaran",
+    "paragraph_use": "Maklumat ini hanya digunakan untuk mempersonalisasikan pengalaman aplikasi dan meningkatkan kebolehgunaan. VECS menyimpan semua data terus pada peranti pengguna dan tidak menghantar maklumat ke pelayan atau perkhidmatan awan luaran. Tiada mekanisme penjejakan, analitik atau pengiklanan digunakan dalam aplikasi.",
+    "paragraph_audio": "Mana-mana ciri audio atau suara bergantung semata-mata pada perkhidmatan peringkat sistem yang disediakan oleh peranti. VECS tidak merekod, menyimpan, atau berkongsi sebarang kandungan yang diucapkan atau dijana.",
+    "paragraph_children": "VECS direka untuk digunakan dalam persekitaran sokongan dan tidak secara sedar mengumpul maklumat peribadi daripada kanak-kanak. Tiada log masuk atau pendaftaran diperlukan pada bila-bila masa."
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "description": "VECS ialah aplikasi komunikasi visual yang direka untuk menyokong individu dengan keupayaan komunikasi terhad atau bukan lisan. Aplikasi ini menggunakan simbol visual yang ringkas serta pilihan output audio untuk membantu pengguna menyatakan keperluan, perasaan, dan pilihan mereka dengan cara yang mudah dan mudah difahami. VECS menumpukan kepada kejelasan, kesederhanaan, dan kemudahan penggunaan bagi menyokong komunikasi harian."
+  },
+  "home": {
+    "search_hint": "Cari kategori...",
+    "error_loading_categories": "Ralat memuatkan kategori"
+  },
+  "onboarding": {
+    "title": "Komunikasi Visual\nMudah",
+    "description": "Aplikasi berasaskan gambar yang membantu kanak-kanak tidak verbal berkomunikasi dengan jelas dan yakin",
+    "get_started": "Mula"
+  },
+  "choose_role": {
+    "title": "Siapa yang menggunakan aplikasi ini?",
+    "child": "Kanak-kanak",
+    "caregiver": "Penjaga",
+    "therapist": "Ahli Terapi",
+    "teacher": "Guru"
+  },
+  "auth": {
+    "sign_up_title": "Mula berkomunikasi dengan VECS",
+    "sign_up_subtitle": "Luahkan diri anda dan kongsi keperluan anda",
+    "google": "Google",
+    "facebook": "Facebook",
+    "name_hint": "Nama",
+    "email_hint": "E-mel",
+    "password_hint": "Kata laluan",
+    "sign_up": "Daftar",
+    "have_account": "Sudah ada akaun? ",
+    "log_in": "Log masuk",
+    "otp_title": "Masukkan Kod 4 Digit",
+    "otp_subtitle": "Masukkan kod 4 digit yang anda terima pada\ne-mel anda.",
+    "continue": "Teruskan",
+    "reset_password": "Set Semula Kata Laluan",
+    "reset_subtitle": "Tetapkan kata laluan baharu untuk akaun anda supaya anda boleh log masuk dan mengakses semua ciri.",
+    "new_password_hint": "Kata Laluan Baharu",
+    "reenter_password_hint": "Masukkan Semula Kata Laluan",
+    "update_password": "Kemas kini Kata Laluan",
+    "forgot_password": "Lupa kata laluan",
+    "forgot_subtitle": "Masukkan e-mel anda untuk proses pengesahan,\nkami akan menghantar kod 4 digit ke e-mel anda.",
+    "welcome_back": "Selamat kembali",
+    "login_subtitle": "Gunakan VECS untuk berkongsi pemikiran,\nperasaan, dan idea anda secara visual.",
+    "login": "Log masuk",
+    "dont_have_account": "Belum mempunyai akaun? ",
+    "join_us": "Sertai kami",
+    "agree_terms": "Saya bersetuju dengan Terma Perkhidmatan & Dasar Privasi"
+  },
+  "category": {
+    "add_title": "Tambah Kategori",
+    "edit_title": "Edit Kategori",
+    "delete_title": "Padam Kategori",
+    "delete_content": "Adakah anda pasti mahu memadam kategori ini? Semua item dalam kategori ini akan dikeluarkan.",
+    "name_en_placeholder": "Nama Kategori (Inggeris)",
+    "name_ms_placeholder": "Nama Kategori (Melayu)",
+    "save": "Simpan",
+    "please_enter_name": "Sila masukkan sekurang-kurangnya satu nama",
+    "please_add_image": "Sila tambah imej",
+    "category_added": "Kategori ditambah",
+    "category_updated": "Kategori dikemas kini",
+    "category_deleted": "Kategori dipadam",
+    "error_loading_words": "Ralat memuatkan perkataan",
+    "no_words": "Tiada perkataan dalam kategori ini"
+  },
+  "card": {
+    "add_title": "Tambah Kad",
+    "edit_title": "Edit Kad",
+    "delete_title": "Padam Kad",
+    "delete_content": "Adakah anda pasti mahu memadam kad ini?",
+    "name_en_placeholder": "Nama Kad (Inggeris)",
+    "name_ms_placeholder": "Nama Kad (Melayu)",
+    "voice_en_label": "Masukkan Suara (Inggeris)",
+    "voice_ms_label": "Masukkan Suara (Melayu)",
+    "save": "Simpan",
+    "could_not_save_audio": "Tidak dapat menyimpan audio: {error}",
+    "could_not_get_audio": "Tidak dapat mendapatkan fail audio",
+    "stop_recording_first": "Hentikan rakaman semasa terlebih dahulu",
+    "mic_permission_required": "Kebenaran mikrofon diperlukan untuk merakam",
+    "recording_english": "Merakam Inggeris... Ketik mik untuk berhenti",
+    "recording_malay": "Merakam Melayu... Ketik mik untuk berhenti",
+    "could_not_start_recording": "Tidak dapat mula merakam: {error}",
+    "recording_saved": "Rakaman disimpan",
+    "could_not_save_recording": "Tidak dapat menyimpan rakaman: {error}",
+    "please_enter_name": "Sila masukkan sekurang-kurangnya satu nama",
+    "card_saved": "Kad disimpan",
+    "card_updated": "Kad dikemas kini",
+    "card_deleted": "Kad dipadam",
+    "recording_in_progress": "Merakam... Ketik mik untuk berhenti",
+    "recording_stop": "Hentikan rakaman",
+    "record": "Rakam",
+    "import_audio": "Import audio"
+  },
+  "favourites": {
+    "title": "Kegemaran",
+    "error_loading": "Ralat memuatkan kegemaran",
+    "empty_title": "Belum ada kegemaran",
+    "empty_subtitle": "Ketik jantung pada mana-mana perkataan untuk menambah di sini"
+  },
+  "common": {
+    "cancel": "Batal",
+    "delete": "Padam",
+    "error": "Ralat",
+    "page_not_found": "Halaman tidak dijumpai"
+  }
+}
