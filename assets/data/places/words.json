@@ -1,0 +1,34 @@
+{
+  "words": [
+    {
+      "image": "assets/images/categories/places/image 75 (1).png",
+      "en": { "word": "PARK", "audio": "sounds/Place Page/Park.m4a" },
+      "ms": { "word": "TAMAN", "audio": "sounds/Place Page/Taman.m4a" }
+    },
+    {
+      "image": "assets/images/categories/places/image 79.png",
+      "en": { "word": "SCHOOL", "audio": "sounds/Place Page/School.m4a" },
+      "ms": { "word": "SEKOLAH", "audio": "sounds/Place Page/Sekolah.m4a" }
+    },
+    {
+      "image": "assets/images/categories/places/image 80.png",
+      "en": { "word": "HOME", "audio": "sounds/Place Page/Home.m4a" },
+      "ms": { "word": "RUMAH", "audio": "sounds/Place Page/Rumah.m4a" }
+    },
+    {
+      "image": "assets/images/categories/places/image 81.png",
+      "en": { "word": "KITCHEN", "audio": "sounds/Place Page/Kitchen.m4a" },
+      "ms": { "word": "DAPUR", "audio": "sounds/Place Page/Dapur.m4a" }
+    },
+    {
+      "image": "assets/images/categories/places/image 82.png",
+      "en": { "word": "BEDROOM", "audio": "sounds/Place Page/Bedroom.m4a" },
+      "ms": { "word": "BILIK TIDUR", "audio": "sounds/Place Page/Bilik Tidur.m4a" }
+    },
+    {
+      "image": "assets/images/categories/places/image 83.png",
+      "en": { "word": "TOILET", "audio": "sounds/Place Page/Toilet.m4a" },
+      "ms": { "word": "TANDAS", "audio": "sounds/Place Page/Tandas.m4a" }
+    }
+  ]
+}

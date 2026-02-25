@@ -1,0 +1,34 @@
+{
+  "words": [
+    {
+      "image": "assets/images/categories/actions/image 29.png",
+      "en": { "word": "HELP", "audio": "sounds/Action Page/Help.m4a" },
+      "ms": { "word": "TOLONG", "audio": "sounds/Action Page/Tolong.m4a" }
+    },
+    {
+      "image": "assets/images/categories/actions/image 30.png",
+      "en": { "word": "PLAY", "audio": "sounds/Action Page/Play.m4a" },
+      "ms": { "word": "MAIN", "audio": "sounds/Action Page/Main.m4a" }
+    },
+    {
+      "image": "assets/images/categories/actions/image 31.png",
+      "en": { "word": "EAT", "audio": "sounds/Action Page/Eat.m4a" },
+      "ms": { "word": "MAKAN", "audio": "sounds/Action Page/Makan.m4a" }
+    },
+    {
+      "image": "assets/images/categories/actions/image 32.png",
+      "en": { "word": "DRINK", "audio": "sounds/Action Page/Drink.m4a" },
+      "ms": { "word": "MINUM", "audio": "sounds/Action Page/Minum.m4a" }
+    },
+    {
+      "image": "assets/images/categories/actions/image 33.png",
+      "en": { "word": "READ", "audio": "sounds/Action Page/Read.m4a" },
+      "ms": { "word": "BACA", "audio": "sounds/Action Page/Baca.m4a" }
+    },
+    {
+      "image": "assets/images/categories/actions/image 34.png",
+      "en": { "word": "OPEN", "audio": "sounds/Action Page/Open.m4a" },
+      "ms": { "word": "BUKA", "audio": "sounds/Action Page/Buka.m4a" }
+    }
+  ]
+}

@@ -40,13 +40,10 @@ class RouteGenerator {
       case AppRoutes.home:
         return MaterialPageRoute(builder: (_) => const HomePage());
       case AppRoutes.category: {
-        String categoryId = 'action';
-        String categoryName = 'ACTION';
         final args = settings.arguments;
-        if (args is Map<String, String>) {
-          categoryId = args['categoryId'] ?? categoryId;
-          categoryName = args['categoryName'] ?? categoryName;
-        }
+        final map = args is Map ? args : <String, dynamic>{};
+        final categoryId = (map['categoryId'] ?? 'action') as String;
+        final categoryName = (map['categoryName'] ?? 'ACTION') as String;
         return MaterialPageRoute(
           builder: (_) => CategoryPage(
             categoryId: categoryId,

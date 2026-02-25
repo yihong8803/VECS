@@ -71,9 +71,27 @@ flutter:
   assets:
     - assets/images/
     - assets/images/categories/
+    - assets/images/categories/actions/
+    - assets/images/categories/things/
+    - assets/images/categories/people/
+    - assets/images/categories/questions/
+    - assets/images/categories/foods/
+    - assets/images/categories/places/
     - assets/icons/
     - assets/data/
+    - assets/data/actions/
+    - assets/data/things/
+    - assets/data/people/
+    - assets/data/question/
+    - assets/data/food/
+    - assets/data/places/
     - assets/sounds/
+    - assets/sounds/Action Page/
+    - assets/sounds/Thing Page/
+    - assets/sounds/People Page/
+    - assets/sounds/Question Page/
+    - assets/sounds/Food Page/
+    - assets/sounds/Place Page/
     - assets/translations/
 
   # An image asset can refer to one or more resolution-specific "variants", see

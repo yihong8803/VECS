@@ -1,0 +1,34 @@
+{
+  "words": [
+    {
+      "image": "assets/images/categories/things/image 41.png",
+      "en": { "word": "BALL", "audio": "sounds/Thing Page/Ball.m4a" },
+      "ms": { "word": "BOLA", "audio": "sounds/Thing Page/Bola.m4a" }
+    },
+    {
+      "image": "assets/images/categories/things/image 42.png",
+      "en": { "word": "SHOES", "audio": "sounds/Thing Page/Shoe.m4a" },
+      "ms": { "word": "KASUT", "audio": "sounds/Thing Page/Kasut.m4a" }
+    },
+    {
+      "image": "assets/images/categories/things/image 43.png",
+      "en": { "word": "BOOKS", "audio": "sounds/Thing Page/Book.m4a" },
+      "ms": { "word": "BUKU", "audio": "sounds/Thing Page/Buku.m4a" }
+    },
+    {
+      "image": "assets/images/categories/things/image 44.png",
+      "en": { "word": "TOYS", "audio": "sounds/Thing Page/Toys.m4a" },
+      "ms": { "word": "MAINAN", "audio": "sounds/Thing Page/Mainan.m4a" }
+    },
+    {
+      "image": "assets/images/categories/things/image 45.png",
+      "en": { "word": "ANIMAL", "audio": "sounds/Thing Page/Animal.m4a" },
+      "ms": { "word": "HAIWAN", "audio": "sounds/Thing Page/Haiwan.m4a" }
+    },
+    {
+      "image": "assets/images/categories/things/image 46.png",
+      "en": { "word": "DOLLS", "audio": "sounds/Thing Page/Dolls.m4a" },
+      "ms": { "word": "PATUNG", "audio": "sounds/Thing Page/Patung.m4a" }
+    }
+  ]
+}

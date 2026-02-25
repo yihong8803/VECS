@@ -29,17 +29,35 @@ class DataStorage {
       await categoriesFile.writeAsString(asset);
     }
 
-    final wordsActionFile = File(p.join(base, 'words_action.json'));
-    if (!await wordsActionFile.exists()) {
-      final asset = await rootBundle.loadString('assets/data/words_action.json');
-      await wordsActionFile.writeAsString(asset);
-    }
-
-    for (final id in ['things', 'people', 'question', 'food', 'places']) {
+    for (final id in ['action', 'things', 'people', 'question', 'food', 'places']) {
       final file = File(p.join(base, 'words_$id.json'));
-      if (!await file.exists()) {
+      var shouldLoadFromAsset = !await file.exists();
+      if (!shouldLoadFromAsset) {
         try {
-          final asset = await rootBundle.loadString('assets/data/words_$id.json');
+          final content = await file.readAsString();
+          final json = jsonDecode(content) as Map<String, dynamic>;
+          final words = json['words'] as List<dynamic>? ?? [];
+          if (words.isEmpty) shouldLoadFromAsset = true;
+        } catch (_) {
+          shouldLoadFromAsset = true;
+        }
+      }
+      if (shouldLoadFromAsset) {
+        try {
+          final assetPath = id == 'action'
+              ? 'assets/data/actions/words.json'
+              : id == 'things'
+                  ? 'assets/data/things/words.json'
+                  : id == 'people'
+                      ? 'assets/data/people/words.json'
+                      : id == 'question'
+                          ? 'assets/data/question/words.json'
+                          : id == 'food'
+                              ? 'assets/data/food/words.json'
+                              : id == 'places'
+                                  ? 'assets/data/places/words.json'
+                                  : 'assets/data/words_$id.json';
+          final asset = await rootBundle.loadString(assetPath);
           await file.writeAsString(asset);
         } catch (_) {
           await file.writeAsString('{"words":[]}');
@@ -67,16 +85,55 @@ class DataStorage {
     );
   }
 
+  static String _getWordsAssetPath(String categoryId) {
+    return categoryId == 'action'
+        ? 'assets/data/actions/words.json'
+        : categoryId == 'things'
+            ? 'assets/data/things/words.json'
+            : categoryId == 'people'
+                ? 'assets/data/people/words.json'
+                : categoryId == 'question'
+                    ? 'assets/data/question/words.json'
+                    : categoryId == 'food'
+                        ? 'assets/data/food/words.json'
+                        : categoryId == 'places'
+                            ? 'assets/data/places/words.json'
+                            : 'assets/data/words_$categoryId.json';
+  }
+
+  static Future<List<Map<String, dynamic>>> _loadWordsFromAsset(String categoryId) async {
+    try {
+      final path = _getWordsAssetPath(categoryId);
+      final s = await rootBundle.loadString(path);
+      final json = jsonDecode(s) as Map<String, dynamic>;
+      final list = json['words'] as List<dynamic>? ?? [];
+      return list.map((e) => Map<String, dynamic>.from(e as Map)).toList();
+    } catch (_) {
+      return [];
+    }
+  }
+
   static Future<List<Map<String, dynamic>>> loadWords(String categoryId) async {
     await _ensureInitialized();
     final base = await _getBasePath();
     final file = File(p.join(base, 'words_$categoryId.json'));
-    if (!await file.exists()) {
-      return [];
+    List<Map<String, dynamic>> list = [];
+    if (await file.exists()) {
+      try {
+        final json = jsonDecode(await file.readAsString()) as Map<String, dynamic>;
+        final raw = json['words'] as List<dynamic>? ?? [];
+        list = raw.map((e) => Map<String, dynamic>.from(e as Map)).toList();
+      } catch (_) {}
     }
-    final json = jsonDecode(await file.readAsString()) as Map<String, dynamic>;
-    final list = json['words'] as List<dynamic>? ?? [];
-    return list.map((e) => Map<String, dynamic>.from(e as Map)).toList();
+    if (list.isEmpty) {
+      list = await _loadWordsFromAsset(categoryId);
+      if (list.isNotEmpty) {
+        await file.writeAsString(
+          const JsonEncoder.withIndent('  ').convert({'words': list}),
+        );
+      }
+    }
+    return list;
   }
 
   static Future<void> saveWords(String categoryId, List<Map<String, dynamic>> words) async {

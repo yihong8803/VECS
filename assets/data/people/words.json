@@ -1,0 +1,34 @@
+{
+  "words": [
+    {
+      "image": "assets/images/categories/people/image 51.png",
+      "en": { "word": "I", "audio": "sounds/People Page/I.m4a" },
+      "ms": { "word": "SAYA", "audio": "sounds/People Page/Saya.m4a" }
+    },
+    {
+      "image": "assets/images/categories/people/image 52.png",
+      "en": { "word": "YOU", "audio": "sounds/People Page/You.m4a" },
+      "ms": { "word": "ANDA", "audio": "sounds/People Page/Awak.m4a" }
+    },
+    {
+      "image": "assets/images/categories/people/image 53.png",
+      "en": { "word": "MOM", "audio": "sounds/People Page/Mom.m4a" },
+      "ms": { "word": "IBU", "audio": "sounds/People Page/Ibu.m4a" }
+    },
+    {
+      "image": "assets/images/categories/people/image 54.png",
+      "en": { "word": "DAD", "audio": "sounds/People Page/Dad.m4a" },
+      "ms": { "word": "AYAH", "audio": "sounds/People Page/Ayah.m4a" }
+    },
+    {
+      "image": "assets/images/categories/people/image 55.png",
+      "en": { "word": "DOCTOR", "audio": "sounds/People Page/Doctor.m4a" },
+      "ms": { "word": "DOKTOR", "audio": "sounds/People Page/Doktor.m4a" }
+    },
+    {
+      "image": "assets/images/categories/people/image 56.png",
+      "en": { "word": "TEACHER", "audio": "sounds/People Page/Teacher.m4a" },
+      "ms": { "word": "GURU", "audio": "sounds/People Page/Cikgu.m4a " }
+    }
+  ]
+}
